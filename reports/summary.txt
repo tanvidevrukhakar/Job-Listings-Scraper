@@ -1,0 +1,5 @@
+JOB LISTINGS SUMMARY
+--------------------
+Total jobs collected: 99
+Different companies: 55
+Jobs with skills/tags: 99
